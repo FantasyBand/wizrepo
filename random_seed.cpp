@@ -1,3 +1,4 @@
+//Test SAST finding
 #include <random>
 #include <ctime>
 
